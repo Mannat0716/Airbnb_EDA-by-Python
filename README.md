@@ -18,6 +18,26 @@ https://mannat0716-airbnb-eda-by-python-app-pd1igg.streamlit.app/
 - Data explorer
 - Plotly visualizations
 
+## Dashboard Preview
+
+### Overview
+
+![](images/overview.png)
+
+### Price Analysis
+
+![](images/price_analysis.png)
+
+### Location Analysis
+
+![](images/location_analysis.png)
+
+### Data Explorer
+
+![](images/data_explorer.png)
+
+---
+
 ## Technologies Used
 
 - Python
